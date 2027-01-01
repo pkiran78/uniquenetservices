@@ -36,17 +36,22 @@ export function ConnectionInquiryForm({
   const [status, setStatus] = useState<{
     type: "idle" | "success" | "error";
     text?: string;
+    whatsappUrl?: string;
     fieldErrors?: Record<string, string[]>;
   }>({ type: "idle" });
 
   const selectedPlan = BROADBAND_PLANS.find((p) => p.slug === planSlug);
-  const whatsappHref = buildWhatsAppUrl(
-    `Hello ${siteConfig.brandName}, I want a new ${connectionType} connection.\nName: ${
-      name || "-"
-    }\nPhone: ${phone || "-"}\nService: ${serviceType}\nPlan: ${
-      selectedPlan ? `${selectedPlan.name} (${tenure} days)` : "Not selected"
-    }\nArea: ${area || "-"}\nAddress: ${address || "-"}`
-  );
+  const formatWhatsAppHref = () =>
+    buildWhatsAppUrl(
+      `Hello ${siteConfig.brandName}, I want a new ${connectionType} connection.\nName: ${
+        name.trim() || "-"
+      }\nPhone: ${phone.trim() || "-"}\nService: ${serviceType}\nPlan: ${
+        selectedPlan ? `${selectedPlan.name} (${tenure} days)` : "Not selected"
+      }\nArea: ${area.trim() || "-"}\nAddress: ${address.trim() || "-"}${
+        message.trim() ? `\nNotes: ${message.trim()}` : ""
+      }`
+    );
+  const whatsappHref = formatWhatsAppHref();
 
   async function handleSubmit(e: FormEvent) {
     e.preventDefault();
@@ -82,9 +87,11 @@ export function ConnectionInquiryForm({
         return;
       }
 
+      const submittedWhatsappUrl = formatWhatsAppHref();
       setStatus({
         type: "success",
         text: payload.message,
+        whatsappUrl: submittedWhatsappUrl,
       });
       setName("");
       setPhone("");
@@ -137,7 +144,7 @@ export function ConnectionInquiryForm({
             <div>
               <p className="font-semibold">{status.text}</p>
               <a
-                href={whatsappHref}
+                href={status.whatsappUrl || whatsappHref}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="mt-2 inline-flex items-center gap-1.5 font-semibold text-emerald-700 underline"
