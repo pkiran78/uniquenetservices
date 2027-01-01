@@ -51,11 +51,11 @@ export default function RootLayout({
   };
 
   return (
-    <html lang="en" suppressHydrationWarning>
+    <html lang="en" className="dark" suppressHydrationWarning>
       <head>
         <script
           dangerouslySetInnerHTML={{
-            __html: `try{if(localStorage.getItem('uns-theme')==='dark'){document.documentElement.classList.add('dark');}}catch(e){}`,
+            __html: `try{if(localStorage.getItem('uns-theme')==='light'){document.documentElement.classList.remove('dark');}}catch(e){}`,
           }}
         />
       </head>
