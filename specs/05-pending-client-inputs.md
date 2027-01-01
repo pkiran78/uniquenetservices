@@ -1,0 +1,60 @@
+# 05 — Pending Client Inputs & Go-Live Checklist
+
+> **Current Deployment (Demo):** `https://uniquenetservices.vercel.app/`
+> **Status:** Built and deployed with `uniquenetservices.in` demo/reference data. Check off each item below once your friend provides the final values, then update the corresponding files and Vercel environment variables.
+
+---
+
+## 1. Brand & Identity *(update `src/config/site.ts`, `tailwind.config.ts`, `public/images/`)*
+
+- [ ] **Business / ISP Name** & short tagline
+- [ ] **Brand Logo** file (PNG or SVG) to replace the icon placeholder in `Navbar.tsx` and `Footer.tsx`
+- [ ] **Primary Brand Color** (confirm `#0066ff` or provide custom hex palette)
+- [ ] **Founded Year** & **ISP Partner / Backbone text** (confirm or remove Maxtech Broadband / Bharti Airtel references)
+
+---
+
+## 2. Contact & Office Details *(update `src/config/site.ts`)*
+
+- [ ] **Support Phone Number** (`phoneDisplay` & `phoneHref`)
+- [ ] **WhatsApp Number** (country code + 10 digits, no `+`)
+- [ ] **Support / Inquiry Email** (`email` & `INQUIRY_TO_EMAIL`)
+- [ ] **Office Address**, landmark, and **Support Hours**
+- [ ] **Social Media Links** (optional: Instagram, Facebook, X/Twitter, LinkedIn)
+
+---
+
+## 3. Billing Portal, Email & Domain *(update Vercel Environment Variables)*
+
+- [ ] **Subscriber Login ("My Account") URL** (`NEXT_PUBLIC_PORTAL_URL`) — from friend's XceedNet / Anonet / ISP billing platform
+- [ ] **Quick Pay URL** (`NEXT_PUBLIC_QUICK_PAY_URL`, optional)
+- [x] **Custom Domain Name** (`NEXT_PUBLIC_SITE_URL` set to `https://www.uniquenetservices.in` as Config in Vercel on `2026-12-29` and redeployed)
+- [x] **Domain Registrar / DNS Access** — `uniquenetservices.in` transferred to **Domain India** (expires `2027-12-27`, Transfer Lock ON, registrant updated `2026-12-28`, renewal reminder set), moved to **Domain India Free DNS** (`a.ns.domainindia.net`, `b.ns.domainindia.net`), and connected to **Vercel** (`@` → `216.198.79.1`, `www` → `5a683200d4697b23.vercel-dns-017.com`) while keeping XceedNet (`*`, `admin` → `54.254.110.113`) live; see [06-domain-transfer-backup.md](./06-domain-transfer-backup.md)
+- [ ] **SMTP Credentials** (`SMTP_HOST`, `SMTP_PORT`, `SMTP_SECURE`, `SMTP_USER`, `SMTP_PASS`) — e.g., Gmail App Password or business SMTP so `POST /api/inquiries` delivers real emails
+- [ ] **Optional Webhook URL** (`INQUIRY_WEBHOOK_URL`, if forwarding leads to a CRM/Google Sheet)
+
+---
+
+## 4. Broadband Plans & Pricing *(update `src/data/plans.ts`)*
+
+- [ ] **Connection Types Offered** (Fiber FTTH, Wireless/WiMAX, or both)
+- [ ] **Final Plan List** (plan names, Mbps speeds, 30 / 180 / 365-day prices)
+- [ ] **FUP / Data Policy**, **Calling perks**, and **Bundled OTT Apps** per plan
+- [ ] **GST & Installation Fee Disclosure** (inclusive vs. exclusive of 18% GST, one-time ONT/router charges)
+
+---
+
+## 5. Services, Coverage & FAQs *(update `src/data/services.ts` & `src/data/coverage.ts`)*
+
+- [ ] **Active Services List** (confirm Broadband, OTT, IPTV/Cable TV, Networking, CCTV — add/remove as needed)
+- [ ] **Coverage Towns / Localities / Pincodes** (and optional customer count stats from `about.php` if desired)
+- [ ] **FAQs** (installation SLA, router policy, renewal steps)
+
+---
+
+## 6. Post-Update Verification
+
+- [ ] Run `npm run typecheck && npm run build` with zero errors
+- [ ] Redeploy on Vercel after updating `NEXT_PUBLIC_*` and `SMTP_*` environment variables
+- [ ] Test **My Account** link opens the friend's billing portal
+- [ ] Submit a test lead on `/contact` and confirm email delivery + WhatsApp pre-fill
