@@ -19,7 +19,7 @@
 - [ ] **Support Phone Number** (`phoneDisplay` & `phoneHref`)
 - [ ] **WhatsApp Number** (country code + 10 digits, no `+`)
 - [ ] **Support / Inquiry Email** (`email` & `INQUIRY_TO_EMAIL`)
-- [ ] **Office Address**, landmark, and **Support Hours**
+- [ ] **Office Address**, landmark, and **Support Hours** *(address updated `2027-01-01`; confirm support hours)*
 - [ ] **Social Media Links** (optional: Instagram, Facebook, X/Twitter, LinkedIn)
 
 ---

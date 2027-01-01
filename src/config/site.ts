@@ -17,8 +17,8 @@ export const siteConfig = {
       process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || "919552230332",
     email: "uniquenet2013@gmail.com",
     address:
-      "Basement, Near Press Maruti Ground, Off Tulja Bhavani Mata Mandir, Shahada, Dist. Nandurbar, Maharashtra – 425409, India",
-    altLandmark: "Old Mohida Road, near Kilbil Hospital, Vrindavan Nagar",
+      "Old Mohida Road, Opposite Kilbil Hospital, Shahada, Dist. Nandurbar, Maharashtra – 425409",
+    altLandmark: "",
     hours: "Mon – Sat: 9:30 AM – 8:00 PM",
   },
   urls: {

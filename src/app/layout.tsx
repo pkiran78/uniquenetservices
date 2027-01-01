@@ -41,8 +41,7 @@ export default function RootLayout({
     foundingDate: String(siteConfig.foundedYear),
     address: {
       "@type": "PostalAddress",
-      streetAddress:
-        "Basement, Near Press Maruti Ground, Off Tulja Bhavani Mata Mandir",
+      streetAddress: "Old Mohida Road, Opposite Kilbil Hospital",
       addressLocality: "Shahada",
       addressRegion: "Maharashtra",
       postalCode: "425409",

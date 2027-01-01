@@ -22,7 +22,7 @@
 
 | Field | Value |
 |---|---|
-| **Office Address** | Basement, Near Press Maruti Ground, Off Tulja Bhavani Mata Mandir (Old Mohida Road, near Kilbil Hospital, Vrindavan Nagar), Shahada, Dist. Nandurbar, Maharashtra – 425409, India |
+| **Office Address** | Old Mohida Road, Opposite Kilbil Hospital, Shahada, Dist. Nandurbar, Maharashtra – 425409 |
 | **Phone / WhatsApp** | `+91 95522 30332` |
 | **Support Email** | `uniquenet2013@gmail.com` |
 | **Primary Website** | `https://uniquenetservices.in` |

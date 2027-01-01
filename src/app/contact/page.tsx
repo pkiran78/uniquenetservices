@@ -64,9 +64,11 @@ export default async function ContactPage({
                 <div>
                   <p className="font-semibold text-slate-900">Address</p>
                   <p className="mt-0.5">{siteConfig.contact.address}</p>
-                  <p className="mt-1 text-xs text-slate-500">
-                    Landmark: {siteConfig.contact.altLandmark}
-                  </p>
+                  {siteConfig.contact.altLandmark && (
+                    <p className="mt-1 text-xs text-slate-500">
+                      Landmark: {siteConfig.contact.altLandmark}
+                    </p>
+                  )}
                 </div>
               </li>
 
