@@ -311,8 +311,9 @@ export function ConnectionInquiryForm({
             className="mt-1.5 w-full rounded-xl border border-slate-300 bg-white px-3.5 py-2.5 text-sm focus:border-brand-500 focus:outline-none focus:ring-2 focus:ring-brand-500/20"
           >
             <option value="30">Monthly (30 Days)</option>
+            <option value="90">Quarterly (90 Days)</option>
             <option value="180">Half-Yearly (180 Days)</option>
-            <option value="365">Yearly (360/365 Days)</option>
+            <option value="365">Yearly (365 Days)</option>
           </select>
         </div>
       </div>

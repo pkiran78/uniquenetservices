@@ -1,9 +1,10 @@
 "use client";
 
 import { useState } from "react";
+import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { Menu, X, Wifi, UserCheck, Phone } from "lucide-react";
+import { Menu, X, UserCheck, Phone } from "lucide-react";
 import { siteConfig } from "@/config/site";
 
 export function Navbar() {
@@ -15,10 +16,7 @@ export function Navbar() {
       {/* Top utility strip */}
       <div className="hidden border-b border-slate-100 bg-slate-900 text-xs text-slate-300 md:block">
         <div className="mx-auto flex max-w-7xl items-center justify-between px-4 py-1.5 sm:px-6 lg:px-8">
-          <p>
-            Serving Shahada, Prakasha, Lonkheda, Khetia &amp; Pansemal since{" "}
-            {siteConfig.foundedYear}
-          </p>
+          <p>Serving since {siteConfig.foundedYear}</p>
           <div className="flex items-center gap-4">
             <a
               href={siteConfig.contact.phoneHref}
@@ -41,15 +39,20 @@ export function Navbar() {
       {/* Main navbar */}
       <div className="mx-auto flex max-w-7xl items-center justify-between px-4 py-3.5 sm:px-6 lg:px-8">
         <Link href="/" className="flex items-center gap-2.5">
-          <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-brand-500 text-white shadow-sm">
-            <Wifi className="h-5 w-5" />
-          </div>
+          <Image
+            src="/images/logo.jpeg"
+            alt={siteConfig.brandName}
+            width={44}
+            height={44}
+            priority
+            className="h-11 w-11 shrink-0 rounded-full object-cover shadow-sm"
+          />
           <div>
             <span className="block text-base font-bold tracking-tight text-slate-900 sm:text-lg">
               {siteConfig.brandName}
             </span>
             <span className="block text-[11px] font-medium uppercase tracking-wider text-brand-600">
-              {siteConfig.altBrandLabel} • Fiber &amp; IT Solutions
+              Fiber &amp; IT Solutions
             </span>
           </div>
         </Link>

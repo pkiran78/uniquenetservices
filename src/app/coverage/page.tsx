@@ -4,7 +4,7 @@ import { siteConfig } from "@/config/site";
 
 export const metadata: Metadata = {
   title: "Coverage Areas",
-  description: `Check FTTH fiber and WiMAX wireless broadband availability from ${siteConfig.brandName} across Shahada, Prakasha, Lonkheda, Khetia, and Pansemal.`,
+  description: `Check FTTH fiber and WiMAX wireless broadband availability from ${siteConfig.brandName} across Shahada, Prakasha, Lonkheda, and Khetia.`,
 };
 
 export default function CoveragePage() {

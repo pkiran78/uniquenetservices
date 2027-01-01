@@ -79,8 +79,8 @@ export default function HomePage() {
                 <Tv className="h-5 w-5" />
               </div>
               <div>
-                <p className="text-sm font-bold text-white">150+ Channels &amp; OTT</p>
-                <p className="text-xs text-slate-400">Hotstar, Zee5, SonyLIV</p>
+                <p className="text-sm font-bold text-white">350+ Channels &amp; OTT</p>
+                <p className="text-xs text-slate-400">Hotstar, ZEE5, SonyLIV, Prime</p>
               </div>
             </div>
             <div className="flex items-center gap-3">
@@ -89,7 +89,7 @@ export default function HomePage() {
               </div>
               <div>
                 <p className="text-sm font-bold text-white">Airtel Media Backbone</p>
-                <p className="text-xs text-slate-400">Maxtech Broadband Partner</p>
+                <p className="text-xs text-slate-400">Powered by Antarjal Interweb Pvt Ltd</p>
               </div>
             </div>
             <div className="flex items-center gap-3">

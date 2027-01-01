@@ -28,7 +28,7 @@ export const inquirySchema = z.object({
     .max(80)
     .default("broadband"),
   planSlug: z.string().trim().max(60).optional().or(z.literal("")),
-  tenure: z.enum(["30", "180", "365", ""]).optional().default("30"),
+  tenure: z.enum(["30", "90", "180", "365", ""]).optional().default("30"),
   area: z
     .string()
     .trim()

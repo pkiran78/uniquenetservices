@@ -1,13 +1,12 @@
 export const siteConfig = {
   brandName: "Unique Net Services",
   shortName: "Unique Net",
-  altBrandLabel: "QLOUD",
   tagline: "High-Speed Fiber Broadband & Digital Entertainment Since 2013",
   description:
     "Unique Net Services provides high-speed FTTH fiber broadband, WiMAX internet, OTT aggregation, IPTV/Cable TV, enterprise networking, and CCTV surveillance across Shahada and neighboring regions.",
   foundedYear: 2013,
   partnership: {
-    ispPartner: 'Maxtech Broadband Pvt. Ltd. (Class "B" ISP, Nashik)',
+    ispPartner: "Antarjal Interweb Pvt Ltd",
     backbone: "Bharti Airtel Pvt. Ltd.",
   },
   contact: {

@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { Check, Sparkles, PhoneCall } from "lucide-react";
+import { Check, Sparkles, PhoneCall, Tv } from "lucide-react";
 import type { BroadbandPlan, TenureKey } from "@/data/plans";
 
 interface PlanCardProps {
@@ -53,24 +53,23 @@ export function PlanCard({ plan, tenure }: PlanCardProps) {
 
         <div className="mt-4 border-y border-slate-100 py-4">
           {priceInfo.amount !== null ? (
-            <div>
-              <div className="flex items-baseline gap-1">
-                <span className="text-2xl font-bold text-brand-600">
-                  ₹{priceInfo.amount.toLocaleString("en-IN")}
-                </span>
-                <span className="text-xs font-medium text-slate-500">
-                  / {priceInfo.validityLabel}
-                </span>
-              </div>
-              <p className="mt-1 text-[11px] text-slate-400">
-                + GST &amp; installation as applicable
-              </p>
+            <div className="flex items-baseline gap-1">
+              <span className="text-2xl font-bold text-brand-600">
+                ₹{priceInfo.amount.toLocaleString("en-IN")}
+              </span>
+              <span className="text-xs font-medium text-slate-500">
+                / {priceInfo.validityLabel}
+              </span>
             </div>
           ) : (
             <div className="text-sm font-medium text-slate-600">
               {priceInfo.validityLabel}
             </div>
           )}
+          <div className="mt-1.5 space-y-0.5 text-xs font-medium text-slate-500">
+            <p>Including GST</p>
+            <p>Installation as applicable</p>
+          </div>
         </div>
 
         <ul className="mt-4 space-y-2.5 text-sm text-slate-700">
@@ -86,11 +85,19 @@ export function PlanCard({ plan, tenure }: PlanCardProps) {
               <strong>Voice:</strong> {plan.calling}
             </span>
           </li>
+          {plan.liveTv && (
+            <li className="flex items-start gap-2">
+              <Tv className="mt-0.5 h-4 w-4 shrink-0 text-emerald-600" />
+              <span>
+                <strong>Live TV:</strong> {plan.liveTv}
+              </span>
+            </li>
+          )}
           {plan.ottApps.length > 0 && (
             <li className="flex items-start gap-2">
               <Check className="mt-0.5 h-4 w-4 shrink-0 text-signal-600" />
               <span>
-                <strong>OTT Apps:</strong> {plan.ottApps.join(", ")}
+                <strong>OTT Apps:</strong> {plan.ottApps.join(" + ")}
               </span>
             </li>
           )}

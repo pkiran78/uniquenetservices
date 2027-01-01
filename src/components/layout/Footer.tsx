@@ -1,5 +1,6 @@
+import Image from "next/image";
 import Link from "next/link";
-import { Wifi, MapPin, Phone, Mail, ExternalLink } from "lucide-react";
+import { MapPin, Phone, Mail, ExternalLink } from "lucide-react";
 import { siteConfig } from "@/config/site";
 import { SERVICES } from "@/data/services";
 
@@ -9,15 +10,19 @@ export function Footer() {
       <div className="mx-auto grid max-w-7xl gap-10 px-4 py-14 sm:px-6 md:grid-cols-2 lg:grid-cols-4 lg:px-8">
         <div>
           <Link href="/" className="flex items-center gap-2.5 text-white">
-            <div className="flex h-9 w-9 items-center justify-center rounded-lg bg-brand-500">
-              <Wifi className="h-5 w-5" />
-            </div>
+            <Image
+              src="/images/logo.jpeg"
+              alt={siteConfig.brandName}
+              width={40}
+              height={40}
+              className="h-10 w-10 shrink-0 rounded-full object-cover shadow-sm"
+            />
             <span className="text-lg font-bold">{siteConfig.brandName}</span>
           </Link>
           <p className="mt-4 text-sm leading-relaxed text-slate-400">
-            Established in {siteConfig.foundedYear}. Technical partner &amp;
-            distributor for {siteConfig.partnership.ispPartner} with media
-            backbone powered by {siteConfig.partnership.backbone}.
+            Established in {siteConfig.foundedYear}. Powered by{" "}
+            {siteConfig.partnership.ispPartner} with media backbone from{" "}
+            {siteConfig.partnership.backbone}.
           </p>
         </div>
 

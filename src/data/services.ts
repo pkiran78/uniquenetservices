@@ -18,12 +18,11 @@ export const SERVICES: ServiceItem[] = [
     summary:
       "Symmetric high-speed FTTH fiber up to 300 Mbps and WiMAX wireless links for remote zones.",
     description:
-      "Backed by our partnership with Class 'B' ISP Maxtech Broadband Pvt. Ltd. and Bharti Airtel's media backbone, we deliver low-latency, high-uptime broadband for homes, students, remote workers, and SMEs.",
+      "Powered by Antarjal Interweb Pvt Ltd with Bharti Airtel's media backbone, we deliver low-latency, high-uptime broadband for homes, students, remote workers, and SMEs.",
     highlights: [
       "FTTH fiber plans from 30 Mbps up to 300 Mbps",
       "Unlimited data plans under standard FUP",
       "WiMAX wireless connectivity for areas beyond fiber reach",
-      "Free unlimited voice calling on 100+ Mbps plans",
       "Dedicated local technician support in Shahada & nearby towns",
     ],
     idealFor: [
@@ -38,12 +37,12 @@ export const SERVICES: ServiceItem[] = [
     shortTitle: "OTT Platforms",
     iconName: "Clapperboard",
     summary:
-      "Multi-device entertainment combining 150+ channels, movies, shows, and live sports in one bundle.",
+      "Multi-device entertainment combining 350+ channels, movies, shows, and live sports in one bundle.",
     description:
       "Stream top regional, Hindi, and English content without juggling multiple subscriptions. Select high-speed broadband plans bundle popular OTT platforms directly with your internet connection.",
     highlights: [
-      "Bundled Disney+ Hotstar, Zee5, and SonyLIV on 150+ Mbps plans",
-      "150+ live channels, movies, TV shows, and sports",
+      "Bundled OTT apps on 75+ Mbps plans (Hotstar, ZEE5, SonyLIV, Amazon Prime on 300 Mbps + 10 OTT apps)",
+      "350+ live channels, movies, TV shows, and sports",
       "Watch across Smart TVs, smartphones, and tablets",
       "Single convenient billing cycle with your broadband plan",
     ],

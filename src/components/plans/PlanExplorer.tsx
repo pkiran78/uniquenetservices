@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import Link from "next/link";
 import {
   BROADBAND_PLANS,
   PLAN_DISCLOSURES,
@@ -30,7 +31,7 @@ export function PlanExplorer({ featuredOnly = false }: PlanExplorerProps) {
     <div>
       <div className="flex flex-col items-center justify-between gap-4 rounded-2xl border border-slate-200 bg-white p-4 shadow-sm sm:flex-row">
         {!featuredOnly ? (
-          <div className="inline-flex rounded-xl bg-slate-100 p-1">
+          <div className="inline-flex flex-wrap rounded-xl bg-slate-100 p-1">
             <button
               type="button"
               onClick={() => setCategory("ftth")}
@@ -56,6 +57,20 @@ export function PlanExplorer({ featuredOnly = false }: PlanExplorerProps) {
             >
               WiMAX (Wireless)
             </button>
+            <button
+              type="button"
+              onClick={() => {
+                setCategory("combo");
+                setOttOnly(false);
+              }}
+              className={`rounded-lg px-4 py-2 text-sm font-semibold transition ${
+                category === "combo"
+                  ? "bg-white text-slate-900 shadow-sm"
+                  : "text-slate-600 hover:text-slate-900"
+              }`}
+            >
+              Combo Plans
+            </button>
           </div>
         ) : (
           <p className="text-sm font-semibold text-slate-700">
@@ -76,7 +91,7 @@ export function PlanExplorer({ featuredOnly = false }: PlanExplorerProps) {
             </label>
           )}
 
-          <div className="inline-flex rounded-xl bg-slate-100 p-1">
+          <div className="inline-flex flex-wrap rounded-xl bg-slate-100 p-1">
             {TENURE_OPTIONS.map((opt) => (
               <button
                 key={opt.key}
@@ -95,11 +110,29 @@ export function PlanExplorer({ featuredOnly = false }: PlanExplorerProps) {
         </div>
       </div>
 
-      <div className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
-        {visiblePlans.map((plan) => (
-          <PlanCard key={plan.slug} plan={plan} tenure={tenure} />
-        ))}
-      </div>
+      {visiblePlans.length > 0 ? (
+        <div className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+          {visiblePlans.map((plan) => (
+            <PlanCard key={plan.slug} plan={plan} tenure={tenure} />
+          ))}
+        </div>
+      ) : (
+        <div className="mt-8 rounded-2xl border border-dashed border-slate-300 bg-white px-6 py-12 text-center shadow-sm">
+          <h3 className="text-lg font-bold text-slate-900">
+            Combo Plans Coming Soon
+          </h3>
+          <p className="mx-auto mt-2 max-w-md text-sm text-slate-600">
+            We are updating our bundled Combo Plans pricing. Contact our desk
+            for the latest combo offers available in your area.
+          </p>
+          <Link
+            href="/contact?service=broadband"
+            className="mt-5 inline-flex items-center justify-center rounded-xl bg-brand-500 px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-brand-600"
+          >
+            Contact for Combo Plans
+          </Link>
+        </div>
+      )}
 
       <ul className="mt-6 space-y-1 text-xs text-slate-500">
         {PLAN_DISCLOSURES.map((note) => (

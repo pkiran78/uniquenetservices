@@ -20,8 +20,7 @@ export default function AboutPage() {
           {siteConfig.foundedYear}
         </h1>
         <p className="mt-4 text-base leading-relaxed text-slate-600">
-          {siteConfig.brandName} (operating under the brand{" "}
-          <strong>{siteConfig.altBrandLabel}</strong>) is an Information
+          {siteConfig.brandName} is an Information
           Technology and Internet Service Provider firm established in{" "}
           {siteConfig.foundedYear} in Shahada, Maharashtra. Our core objective is
           to implement modern technological ideologies and deliver dynamic,
@@ -36,9 +35,9 @@ export default function AboutPage() {
             Authorized ISP Partner
           </h2>
           <p className="mt-2 text-sm leading-relaxed text-slate-600">
-            We operate as a technical partner and distributor for{" "}
-            <strong>{siteConfig.partnership.ispPartner}</strong>, bringing
-            regulated, carrier-grade broadband services to regional towns.
+            Powered by <strong>{siteConfig.partnership.ispPartner}</strong>,
+            bringing regulated, carrier-grade broadband services to regional
+            towns.
           </p>
         </div>
 

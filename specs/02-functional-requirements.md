@@ -5,11 +5,11 @@
 | Route | Purpose |
 |---|---|
 | `/` | Home page: Hero banner, key highlights (since 2013, fiber speeds up to 300 Mbps), featured plans preview, core services overview, coverage areas, quick connection inquiry CTA. |
-| `/about` | Company story (founded 2013), partnership with Maxtech Broadband Pvt. Ltd. & Bharti Airtel backbone, mission, milestones, and why choose us. |
-| `/plans` | Full interactive broadband pricing directory (FTTH & WiMAX tabs, 30/180/365-day tenure switcher, OTT/calling filters, GST/FUP disclosures, "Get This Plan" pre-fills inquiry form). |
+| `/about` | Company story (founded 2013), Powered by Antarjal Interweb Pvt Ltd & Bharti Airtel backbone, mission, milestones, and why choose us. |
+| `/plans` | Full interactive broadband pricing directory (FTTH, WiMAX & Combo Plans tabs, 30/90/180/365-day tenure switcher, OTT/calling filters, GST/FUP disclosures, "Get This Plan" pre-fills inquiry form). |
 | `/services` | Overview of all 5 service verticals (Broadband, OTT, IPTV/Cable TV, Networking, CCTV). |
 | `/services/[slug]` | Dedicated detail pages for each service (`broadband`, `ott`, `iptv-cable`, `networking`, `cctv`) with deliverables, use cases (Home vs. Business), and a contextual quote/inquiry CTA. |
-| `/coverage` | Interactive coverage area list (Shahada, Prakasha, Lonkheda, Khetia, Pansemal) + area search/check with fallback "Request expansion in your area" form. |
+| `/coverage` | Interactive coverage area list (Shahada, Prakasha, Lonkheda, Khetia) + area search/check with fallback "Request expansion in your area" form. |
 | `/contact` | New connection request & support form, clickable phone/WhatsApp links, office address, business hours, and embedded Google Map. |
 | **External Link:** `My Account` | Header/footer CTA linking directly to the configured ISP billing/RADIUS portal (`NEXT_PUBLIC_PORTAL_URL`, e.g., `https://uniquenetshahada.uniquenetservices.in/subscriber/sessions/new`) in a new tab with `rel="noopener noreferrer"`. |
 

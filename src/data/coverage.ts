@@ -40,14 +40,6 @@ export const COVERAGE_AREAS: CoverageArea[] = [
     status: "Active",
     notes: "Cross-border town coverage for homes, shops, and offices.",
   },
-  {
-    name: "Pansemal",
-    district: "Barwani",
-    state: "Madhya Pradesh",
-    technologies: ["FTTH Fiber", "WiMAX Wireless"],
-    status: "Active",
-    notes: "Broadband internet, networking, and CCTV installation supported.",
-  },
 ];
 
 export interface FaqItem {
@@ -67,18 +59,18 @@ export const FAQS: FaqItem[] = [
       "Existing subscribers can click 'My Account' in the top navigation bar to sign in to the subscriber portal using their username or registered mobile number.",
   },
   {
-    question: "Which plans include free OTT apps like Hotstar, Zee5, and SonyLIV?",
+    question: "Which plans include free OTT apps like Hotstar, ZEE5, SonyLIV, and Amazon Prime?",
     answer:
-      "Our 150 Mbps, 200 Mbps, and 300 Mbps FTTH plans include bundled OTT subscriptions (Disney+ Hotstar, Zee5, and SonyLIV) along with free unlimited voice calling.",
+      "Bundled OTT benefits start from our 75 Mbps FTTH plan: 75 Mbps (Hotstar + 10 OTT apps), 100 Mbps (Hotstar + ZEE5 + 10 OTT apps), 150 & 200 Mbps (Hotstar + ZEE5 + SonyLIV + 10 OTT apps), and 300 Mbps (Hotstar + ZEE5 + SonyLIV + Amazon Prime + 10 OTT apps).",
   },
   {
     question: "What if fiber is not yet available on my street?",
     answer:
-      "In outer or rural zones where FTTH fiber has not reached yet, we offer WiMAX wireless broadband plans (10–20 Mbps) subject to line-of-sight feasibility.",
+      "In outer or rural zones where FTTH fiber has not reached yet, we offer WiMAX wireless broadband plans (40 Mbps & 75 Mbps) subject to line-of-sight feasibility.",
   },
   {
     question: "Are GST and installation charges included in the listed plan prices?",
     answer:
-      "Listed plan rates generally exclude 18% GST and one-time router/ONT installation charges. Contact our support desk for an exact total quote for your address.",
+      "Listed plan prices are inclusive of GST. One-time router/ONT installation charges apply as applicable depending on your location and feasibility.",
   },
 ];

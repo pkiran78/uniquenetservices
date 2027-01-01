@@ -26,7 +26,9 @@ export default async function ContactPage({
   const planParam = firstParam(resolved.plan);
   const rawTenure = firstParam(resolved.tenure, "30");
   const tenureParam: TenureKey =
-    rawTenure === "180" || rawTenure === "365" ? rawTenure : "30";
+    rawTenure === "90" || rawTenure === "180" || rawTenure === "365"
+      ? rawTenure
+      : "30";
   const serviceParam = firstParam(resolved.service, "broadband");
   const areaParam = firstParam(resolved.area);
 

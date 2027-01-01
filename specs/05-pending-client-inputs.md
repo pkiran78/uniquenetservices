@@ -8,9 +8,9 @@
 ## 1. Brand & Identity *(update `src/config/site.ts`, `tailwind.config.ts`, `public/images/`)*
 
 - [ ] **Business / ISP Name** & short tagline
-- [ ] **Brand Logo** file (PNG or SVG) to replace the icon placeholder in `Navbar.tsx` and `Footer.tsx`
+- [x] **Brand Logo** file (`public/images/logo.jpeg` added to `Navbar.tsx` and `Footer.tsx`, `QLOUD` removed from navbar)
 - [ ] **Primary Brand Color** (confirm `#0066ff` or provide custom hex palette)
-- [ ] **Founded Year** & **ISP Partner / Backbone text** (confirm or remove Maxtech Broadband / Bharti Airtel references)
+- [ ] **Founded Year** & **ISP Partner / Backbone text** *(ISP partner updated to Antarjal Interweb Pvt Ltd; confirm Bharti Airtel reference & founded year)*
 
 ---
 
@@ -37,10 +37,10 @@
 
 ## 4. Broadband Plans & Pricing *(update `src/data/plans.ts`)*
 
-- [ ] **Connection Types Offered** (Fiber FTTH, Wireless/WiMAX, or both)
-- [ ] **Final Plan List** (plan names, Mbps speeds, 30 / 180 / 365-day prices)
-- [ ] **FUP / Data Policy**, **Calling perks**, and **Bundled OTT Apps** per plan
-- [ ] **GST & Installation Fee Disclosure** (inclusive vs. exclusive of 18% GST, one-time ONT/router charges)
+- [x] **Connection Types Offered** (Fiber FTTH & Wireless/WiMAX updated `2027-01-01`)
+- [x] **Final Plan List** (FTTH, WiMAX & Combo Plans — 30 / 90 / 180 / 365-day prices updated `2027-01-01`)
+- [ ] **FUP / Data Policy**, ~~Calling perks~~ *(Not Available)*, and ~~Bundled OTT Apps~~ *(updated `2027-01-01`)* per plan
+- [x] **GST & Installation Fee Disclosure** (`Including GST` / `Installation as applicable` updated across plan cards, disclosures, FAQ, and specs on `2027-01-01`)
 
 ---
 

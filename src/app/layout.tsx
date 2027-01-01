@@ -47,7 +47,7 @@ export default function RootLayout({
       postalCode: "425409",
       addressCountry: "IN",
     },
-    areaServed: ["Shahada", "Prakasha", "Lonkheda", "Khetia", "Pansemal"],
+    areaServed: ["Shahada", "Prakasha", "Lonkheda", "Khetia"],
   };
 
   return (
