@@ -8,15 +8,174 @@
   }
 
   body {
-    @apply bg-slate-50 text-slate-900 antialiased;
+    @apply bg-white text-slate-800 antialiased transition-colors duration-200;
+  }
+
+  html.dark {
+    color-scheme: dark;
+  }
+
+  html.dark body {
+    background-color: #0b0f12;
+    color: #e5e7eb;
   }
 }
 
 .bg-fiber-grid {
+  background-color: #1f2937;
   background-image:
-    radial-gradient(circle at 15% 20%, rgba(0, 102, 255, 0.22), transparent 40%),
-    radial-gradient(circle at 85% 30%, rgba(6, 182, 212, 0.18), transparent 45%),
-    linear-gradient(to right, rgba(148, 163, 184, 0.08) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(148, 163, 184, 0.08) 1px, transparent 1px);
+    radial-gradient(circle at 15% 20%, rgba(21, 128, 61, 0.34), transparent 42%),
+    radial-gradient(circle at 85% 30%, rgba(16, 185, 129, 0.18), transparent 45%),
+    linear-gradient(to right, rgba(209, 213, 219, 0.08) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(209, 213, 219, 0.08) 1px, transparent 1px);
+  background-size: auto, auto, 40px 40px, 40px 40px;
+}
+
+/* Corporate Green & Charcoal Dark Theme */
+html.dark .bg-white,
+html.dark .bg-white\/95 {
+  background-color: #141a1f;
+}
+
+html.dark header.bg-white\/95 {
+  background-color: rgba(11, 15, 18, 0.94);
+}
+
+html.dark .bg-slate-50 {
+  background-color: #0b0f12;
+}
+
+html.dark .bg-slate-100 {
+  background-color: #10151a;
+}
+
+/* Keep active pills and dark secondary buttons distinct from #141a1f cards */
+html.dark .bg-slate-100 .bg-white {
+  background-color: #1f2933;
+}
+
+html.dark a.bg-slate-900,
+html.dark button.bg-slate-900 {
+  background-color: #27323b;
+  border: 1px solid #384652;
+}
+
+html.dark a.bg-slate-900:hover,
+html.dark button.bg-slate-900:hover {
+  background-color: #384652;
+}
+
+html.dark footer {
+  background-color: #090c0f;
+  border-color: #1f2933;
+}
+
+html.dark .bg-brand-50 {
+  background-color: rgba(21, 128, 61, 0.2);
+}
+
+html.dark .bg-emerald-50 {
+  background-color: rgba(16, 185, 129, 0.14);
+}
+
+/* Borders */
+html.dark .border-slate-100,
+html.dark .border-slate-200,
+html.dark .border-slate-200\/80 {
+  border-color: #232d35;
+}
+
+html.dark .border-slate-300 {
+  border-color: #34414c;
+}
+
+/* Typography */
+html.dark .text-slate-900 {
+  color: #f3f4f6;
+}
+
+html.dark .text-slate-800 {
+  color: #e5e7eb;
+}
+
+html.dark .text-slate-700 {
+  color: #d1d5db;
+}
+
+html.dark .text-slate-600 {
+  color: #9ca3af;
+}
+
+html.dark .text-slate-500 {
+  color: #9ca3af;
+}
+
+html.dark .text-brand-600 {
+  color: #4ade80;
+}
+
+html.dark .text-signal-600 {
+  color: #34d399;
+}
+
+html.dark .text-emerald-700 {
+  color: #34d399;
+}
+
+/* Hover states */
+html.dark .hover\:bg-slate-50:hover,
+html.dark .hover\:bg-slate-100:hover {
+  background-color: #1f2933;
+}
+
+html.dark .hover\:text-slate-900:hover {
+  color: #ffffff;
+}
+
+/* Form controls */
+html.dark input,
+html.dark select,
+html.dark textarea {
+  background-color: #0e1317;
+  border-color: #34414c;
+  color: #f3f4f6;
+}
+
+html.dark input::placeholder,
+html.dark textarea::placeholder {
+  color: #6b7280;
+}
+
+html.dark input:focus,
+html.dark select:focus,
+html.dark textarea:focus {
+  border-color: #34d399;
+}
+
+/* Subtle glow for highlighted plan cards in dark mode */
+html.dark .ring-brand-500\/20 {
+  --tw-ring-color: rgba(52, 211, 153, 0.28);
+}
+
+/* Highlighted top navigation pills in dark mode */
+html.dark .nav-pill {
+  background-color: #1c262e;
+  border-color: #34414c;
+  color: #e5e7eb;
+}
+
+html.dark .nav-pill:hover {
+  background-color: rgba(21, 128, 61, 0.22);
+  border-color: #34d399;
+  color: #4ade80;
+}
+
+html.dark .bg-fiber-grid {
+  background-color: #0b0f12;
+  background-image:
+    radial-gradient(circle at 15% 20%, rgba(21, 128, 61, 0.36), transparent 42%),
+    radial-gradient(circle at 85% 28%, rgba(52, 211, 153, 0.18), transparent 46%),
+    linear-gradient(to right, rgba(156, 163, 175, 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(156, 163, 175, 0.06) 1px, transparent 1px);
   background-size: auto, auto, 40px 40px, 40px 40px;
 }

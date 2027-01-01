@@ -6,6 +6,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { Menu, X, UserCheck, Phone } from "lucide-react";
 import { siteConfig } from "@/config/site";
+import { ThemeToggle } from "./ThemeToggle";
 
 export function Navbar() {
   const [mobileOpen, setMobileOpen] = useState(false);
@@ -60,7 +61,7 @@ export function Navbar() {
         {/* Desktop links */}
         <nav
           aria-label="Primary"
-          className="hidden items-center gap-1 lg:flex"
+          className="hidden items-center gap-1.5 lg:flex"
         >
           {siteConfig.navLinks.map((link) => {
             const active =
@@ -71,10 +72,10 @@ export function Navbar() {
               <Link
                 key={link.href}
                 href={link.href}
-                className={`rounded-lg px-3.5 py-2 text-sm font-medium transition-colors ${
+                className={`rounded-lg border px-3.5 py-2 text-sm font-semibold transition-all ${
                   active
-                    ? "bg-brand-50 text-brand-600"
-                    : "text-slate-700 hover:bg-slate-100 hover:text-slate-900"
+                    ? "border-brand-600 bg-brand-500 text-white shadow-sm"
+                    : "nav-pill border-slate-200 bg-slate-50 text-slate-800 shadow-sm hover:-translate-y-0.5 hover:border-brand-500 hover:bg-brand-50 hover:text-brand-600"
                 }`}
               >
                 {link.label}
@@ -85,6 +86,7 @@ export function Navbar() {
 
         {/* Desktop actions */}
         <div className="hidden items-center gap-2.5 lg:flex">
+          <ThemeToggle />
           <a
             href={siteConfig.urls.portalUrl}
             target="_blank"
@@ -102,22 +104,25 @@ export function Navbar() {
           </Link>
         </div>
 
-        {/* Mobile menu toggle */}
-        <button
-          type="button"
-          onClick={() => setMobileOpen((prev) => !prev)}
-          aria-label="Toggle navigation menu"
-          aria-expanded={mobileOpen}
-          className="inline-flex items-center justify-center rounded-lg border border-slate-200 p-2 text-slate-700 hover:bg-slate-100 lg:hidden"
-        >
-          {mobileOpen ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
-        </button>
+        {/* Mobile actions */}
+        <div className="flex items-center gap-2 lg:hidden">
+          <ThemeToggle />
+          <button
+            type="button"
+            onClick={() => setMobileOpen((prev) => !prev)}
+            aria-label="Toggle navigation menu"
+            aria-expanded={mobileOpen}
+            className="inline-flex items-center justify-center rounded-lg border border-slate-200 p-2 text-slate-700 hover:bg-slate-100"
+          >
+            {mobileOpen ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
+          </button>
+        </div>
       </div>
 
       {/* Mobile drawer */}
       {mobileOpen && (
         <div className="border-t border-slate-200 bg-white px-4 pb-5 pt-3 lg:hidden">
-          <nav className="flex flex-col gap-1">
+          <nav className="flex flex-col gap-1.5">
             {siteConfig.navLinks.map((link) => {
               const active =
                 link.href === "/"
@@ -128,10 +133,10 @@ export function Navbar() {
                   key={link.href}
                   href={link.href}
                   onClick={() => setMobileOpen(false)}
-                  className={`rounded-lg px-3 py-2.5 text-sm font-medium ${
+                  className={`rounded-lg border px-3.5 py-2.5 text-sm font-semibold transition ${
                     active
-                      ? "bg-brand-50 text-brand-600"
-                      : "text-slate-700 hover:bg-slate-100"
+                      ? "border-brand-600 bg-brand-500 text-white shadow-sm"
+                      : "nav-pill border-slate-200 bg-slate-50 text-slate-800 hover:border-brand-500 hover:bg-brand-50 hover:text-brand-600"
                   }`}
                 >
                   {link.label}

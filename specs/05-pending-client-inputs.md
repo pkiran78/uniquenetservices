@@ -9,7 +9,7 @@
 
 - [ ] **Business / ISP Name** & short tagline
 - [x] **Brand Logo** file (`public/images/logo.jpeg` added to `Navbar.tsx` and `Footer.tsx`, `QLOUD` removed from navbar)
-- [ ] **Primary Brand Color** (confirm `#0066ff` or provide custom hex palette)
+- [x] **Primary Brand Color** — Corporate Green (`#15803d` / `#166534`) & Grey with White background (+ matching Dark toggle) applied `2027-01-01`
 - [ ] **Founded Year** & **ISP Partner / Backbone text** *(ISP partner updated to Antarjal Interweb Pvt Ltd; confirm Bharti Airtel reference & founded year)*
 
 ---
