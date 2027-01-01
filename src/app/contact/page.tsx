@@ -88,6 +88,21 @@ export default async function ContactPage({
               </li>
 
               <li className="flex items-start gap-3">
+                <Phone className="mt-0.5 h-5 w-5 shrink-0 text-brand-500" />
+                <div>
+                  <p className="font-semibold text-slate-900">
+                    Management Queries
+                  </p>
+                  <a
+                    href={siteConfig.contact.managementPhoneHref}
+                    className="mt-0.5 block font-medium text-brand-600 hover:underline"
+                  >
+                    {siteConfig.contact.managementPhoneDisplay}
+                  </a>
+                </div>
+              </li>
+
+              <li className="flex items-start gap-3">
                 <Mail className="mt-0.5 h-5 w-5 shrink-0 text-brand-500" />
                 <div>
                   <p className="font-semibold text-slate-900">Email</p>

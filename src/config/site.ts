@@ -12,6 +12,8 @@ export const siteConfig = {
   contact: {
     phoneDisplay: "+91 95522 30332",
     phoneHref: "tel:+919552230332",
+    managementPhoneDisplay: "+91 81491 95756",
+    managementPhoneHref: "tel:+918149195756",
     whatsappNumber:
       process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || "919552230332",
     email: "uniquenet2013@gmail.com",

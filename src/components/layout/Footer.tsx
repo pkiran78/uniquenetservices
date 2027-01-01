@@ -91,6 +91,20 @@ export function Footer() {
                 {siteConfig.contact.phoneDisplay}
               </a>
             </li>
+            <li className="flex items-start gap-2.5">
+              <Phone className="mt-0.5 h-4 w-4 shrink-0 text-signal-400" />
+              <div>
+                <a
+                  href={siteConfig.contact.managementPhoneHref}
+                  className="hover:text-white"
+                >
+                  {siteConfig.contact.managementPhoneDisplay}
+                </a>
+                <span className="block text-[11px] text-slate-500">
+                  Management Queries
+                </span>
+              </div>
+            </li>
             <li className="flex items-center gap-2.5">
               <Mail className="h-4 w-4 shrink-0 text-signal-400" />
               <a
@@ -110,7 +124,7 @@ export function Footer() {
             &copy; {new Date().getFullYear()} {siteConfig.brandName}. All rights
             reserved.
           </p>
-          <p>Broadband • OTT • IPTV • Networking • CCTV</p>
+          <p>Broadband • OTT • IPTV • Networking • CCTV • Web Solutions</p>
         </div>
       </div>
     </footer>

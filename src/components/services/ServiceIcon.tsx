@@ -1,4 +1,4 @@
-import { Wifi, Clapperboard, Tv, Network, Cctv } from "lucide-react";
+import { Wifi, Clapperboard, Tv, Network, Cctv, Globe } from "lucide-react";
 import type { ServiceItem } from "@/data/services";
 
 const ICON_MAP = {
@@ -7,6 +7,7 @@ const ICON_MAP = {
   Tv,
   Network,
   Cctv,
+  Globe,
 } as const;
 
 export function ServiceIcon({

@@ -24,6 +24,7 @@
 |---|---|
 | **Office Address** | Old Mohida Road, Opposite Kilbil Hospital, Shahada, Dist. Nandurbar, Maharashtra – 425409 |
 | **Phone / WhatsApp** | `+91 95522 30332` |
+| **Management Queries** | `+91 81491 95756` |
 | **Support Email** | `uniquenet2013@gmail.com` |
 | **Primary Website** | `https://uniquenetservices.in` |
 | **Subscriber Portal ("My Account")** | `https://uniquenetshahada.uniquenetservices.in/subscriber/sessions/new` *(XceedNet portal)* |
@@ -64,6 +65,10 @@ Primary operational regions:
 ### 4.5 CCTV Surveillance Systems
 - Security and camera surveillance tailored for homes, retail shops, and factories.
 - Supports live monitoring, tracking, recording, and local/premises storage within customer budgets.
+
+### 4.6 Website Building, Designing & Hosting
+- Custom responsive website design and development for local businesses, institutions, and enterprises.
+- Reliable managed web hosting, HTTPS/SSL setup, domain/DNS configuration, WhatsApp/contact form integration, and ongoing maintenance.
 
 ---
 

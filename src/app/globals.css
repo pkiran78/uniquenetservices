@@ -170,6 +170,39 @@ html.dark .nav-pill:hover {
   color: #4ade80;
 }
 
+/* Corporate green & grey plan boxes in dark mode */
+html.dark .plan-card {
+  background-image: linear-gradient(135deg, #1b2329 0%, #141b20 55%, #112219 100%);
+  border-color: #2f3c46;
+}
+
+html.dark .plan-card-featured {
+  background-image: linear-gradient(135deg, #13281d 0%, #141d21 55%, #1b242a 100%);
+  border-color: #22c55e;
+}
+
+html.dark .plan-toolbar {
+  background-image: linear-gradient(90deg, #1b2329 0%, #151c22 60%, #112219 100%);
+  border-color: #2f3c46;
+}
+
+html.dark .plan-card .bg-slate-200\/80,
+html.dark .plan-card-featured .bg-slate-200\/80 {
+  background-color: #243038;
+  border-color: #384652;
+  color: #d1d5db;
+}
+
+html.dark .plan-card .border-slate-300\/70,
+html.dark .plan-card-featured .border-slate-300\/70 {
+  border-color: #2c3842;
+}
+
+html.dark .plan-card .ring-white,
+html.dark .plan-card-featured .ring-white {
+  --tw-ring-color: #141a1f;
+}
+
 html.dark .bg-fiber-grid {
   background-color: #0b0f12;
   background-image:

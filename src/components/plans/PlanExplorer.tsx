@@ -29,7 +29,7 @@ export function PlanExplorer({ featuredOnly = false }: PlanExplorerProps) {
 
   return (
     <div>
-      <div className="flex flex-col items-center justify-between gap-4 rounded-2xl border border-slate-200 bg-white p-4 shadow-sm sm:flex-row">
+      <div className="plan-toolbar flex flex-col items-center justify-between gap-4 rounded-2xl border border-slate-300 bg-gradient-to-r from-slate-100 via-slate-50 to-brand-50/60 p-4 shadow-sm sm:flex-row">
         {!featuredOnly ? (
           <div className="inline-flex flex-wrap rounded-xl bg-slate-100 p-1">
             <button

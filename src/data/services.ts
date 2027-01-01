@@ -2,7 +2,7 @@ export interface ServiceItem {
   slug: string;
   title: string;
   shortTitle: string;
-  iconName: "Wifi" | "Clapperboard" | "Tv" | "Network" | "Cctv";
+  iconName: "Wifi" | "Clapperboard" | "Tv" | "Network" | "Cctv" | "Globe";
   summary: string;
   description: string;
   highlights: string[];
@@ -113,6 +113,28 @@ export const SERVICES: ServiceItem[] = [
       "Residential homes & apartment complexes",
       "Retail shops & jewelry/medical stores",
       "Warehouses, factories, and petrol pumps",
+    ],
+  },
+  {
+    slug: "web-solutions",
+    title: "Website Building, Designing & Hosting",
+    shortTitle: "Web Design & Hosting",
+    iconName: "Globe",
+    summary:
+      "Custom responsive websites, modern UI design, domain setup, and reliable managed web hosting.",
+    description:
+      "Build a strong online presence for your business with end-to-end website design, development, domain management, SSL security, and dependable hosting backed by our local technical support team.",
+    highlights: [
+      "Custom mobile-friendly business & portfolio website design",
+      "Modern, fast-loading website development & SEO-ready structure",
+      "Reliable web hosting with HTTPS/SSL security setup",
+      "Domain registration, DNS configuration & ongoing maintenance",
+      "Contact forms, WhatsApp integration & Google Maps setup",
+    ],
+    idealFor: [
+      "Local businesses, shops & showrooms",
+      "Schools, clinics, and professionals",
+      "Startups & growing enterprises",
     ],
   },
 ];

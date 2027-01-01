@@ -13,20 +13,20 @@ export function PlanCard({ plan, tenure }: PlanCardProps) {
 
   return (
     <div
-      className={`relative flex flex-col justify-between rounded-2xl border bg-white p-6 shadow-sm transition hover:-translate-y-0.5 hover:shadow-md ${
+      className={`relative flex flex-col justify-between rounded-2xl border p-6 shadow-sm transition hover:-translate-y-0.5 hover:shadow-md ${
         isHighlighted
-          ? "border-brand-500 ring-1 ring-brand-500/20"
-          : "border-slate-200"
+          ? "plan-card-featured border-brand-500 bg-gradient-to-br from-brand-50 via-slate-50 to-slate-100 ring-1 ring-brand-500/25"
+          : "plan-card border-slate-300 bg-gradient-to-br from-slate-100 via-slate-50 to-brand-50/60 hover:border-brand-500/60"
       }`}
     >
       {plan.badge && (
         <span
-          className={`absolute -top-3 right-5 inline-flex items-center gap-1 rounded-full px-3 py-1 text-xs font-semibold text-white shadow-sm ${
+          className={`absolute -top-3 right-5 z-10 inline-flex items-center gap-1 rounded-full px-3 py-1 text-xs font-semibold text-white shadow-sm ring-2 ring-white dark:ring-slate-900 ${
             plan.badge === "OTT Included"
               ? "bg-signal-600"
               : plan.badge === "Max Speed"
               ? "bg-slate-900"
-              : "bg-brand-500"
+              : "bg-brand-600"
           }`}
         >
           <Sparkles className="h-3 w-3" />
@@ -35,23 +35,33 @@ export function PlanCard({ plan, tenure }: PlanCardProps) {
       )}
 
       <div>
-        <div className="flex items-baseline justify-between gap-2">
-          <h3 className="text-base font-semibold text-slate-900">
-            {plan.name}
-          </h3>
-          <span className="rounded-md bg-slate-100 px-2 py-0.5 text-[11px] font-semibold uppercase text-slate-600">
-            {plan.category}
-          </span>
+        <div
+          className={`plan-header-box rounded-xl p-4 text-white shadow-sm ${
+            isHighlighted
+              ? "bg-gradient-to-br from-brand-700 via-brand-600 to-signal-600"
+              : "bg-gradient-to-br from-slate-800 via-slate-700 to-brand-700"
+          }`}
+        >
+          <div className="flex items-center justify-between gap-2">
+            <h3 className="text-base font-bold tracking-tight text-white">
+              {plan.name}
+            </h3>
+            <span className="shrink-0 rounded-md border border-white/25 bg-white/15 px-2 py-0.5 text-[10px] font-bold uppercase tracking-wider text-white backdrop-blur-sm">
+              {plan.category}
+            </span>
+          </div>
+
+          <div className="mt-3 flex items-baseline gap-1.5">
+            <span className="text-4xl font-extrabold tracking-tight text-white">
+              {plan.speedMbps}
+            </span>
+            <span className="text-sm font-bold uppercase tracking-wide text-emerald-100">
+              Mbps
+            </span>
+          </div>
         </div>
 
-        <div className="mt-4 flex items-baseline gap-1.5">
-          <span className="text-4xl font-extrabold tracking-tight text-slate-900">
-            {plan.speedMbps}
-          </span>
-          <span className="text-base font-semibold text-slate-500">Mbps</span>
-        </div>
-
-        <div className="mt-4 border-y border-slate-100 py-4">
+        <div className="mt-3 border-b border-slate-300/70 pb-4 pt-1">
           {priceInfo.amount !== null ? (
             <div className="flex items-baseline gap-1">
               <span className="text-2xl font-bold text-brand-600">

@@ -16,7 +16,7 @@
 
 ## 2. Contact & Office Details *(update `src/config/site.ts`)*
 
-- [ ] **Support Phone Number** (`phoneDisplay` & `phoneHref`)
+- [ ] **Support Phone Number** (`phoneDisplay` & `phoneHref`; management number `+91 81491 95756` added `2027-01-01`)
 - [ ] **WhatsApp Number** (country code + 10 digits, no `+`)
 - [ ] **Support / Inquiry Email** (`email` & `INQUIRY_TO_EMAIL`)
 - [ ] **Office Address**, landmark, and **Support Hours** *(address updated `2027-01-01`; confirm support hours)*
@@ -46,7 +46,7 @@
 
 ## 5. Services, Coverage & FAQs *(update `src/data/services.ts` & `src/data/coverage.ts`)*
 
-- [ ] **Active Services List** (confirm Broadband, OTT, IPTV/Cable TV, Networking, CCTV — add/remove as needed)
+- [ ] **Active Services List** (Broadband, OTT, IPTV/Cable TV, Networking, CCTV, and **Website Building, Designing & Hosting** added `2027-01-01` — confirm final list)
 - [ ] **Coverage Towns / Localities / Pincodes** (and optional customer count stats from `about.php` if desired)
 - [ ] **FAQs** (installation SLA, router policy, renewal steps)
 
